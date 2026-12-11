@@ -1,17 +1,17 @@
-<h1 align="center">Hi 👋, I'm Sylvester-Konana</h1>
+<h1 align="center">Hi , I'm Sylvester-Konana</h1>
 <h3 align="center">Full-Stack Developer</h3>
 
 
-## 🚀 About Me
+## About Me
 
-- 🌱 Currently learning **Advanced Full-Stack Development**
-- 💻 Building **AgriLink – Connecting Farmers and Buyers**
-- 🔭 Interested in **Web Development, APIs, and Open Source**
-- ⚡ Fun fact: I enjoy solving real-world problems through technology
+-  Currently learning **Advanced Full-Stack Development**
+-  Building **AgriLink – Connecting Farmers and Buyers**
+-  Interested in **Web Development, APIs, and Open Source**
+-  Fun fact: I enjoy solving real-world problems through technology
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 ###  Frontend
 
@@ -43,12 +43,12 @@
 
 
 ---
-## 🤝 Connect With Me
+## Connect With Me
 
 - LinkedIn: www.linkedin.com/in/sylvester-konana
 - Email: sylvesterkonana005@gmail.com
 
 ---
 
-⭐ If you like my projects, consider giving them a star!
+If you like my projects, consider giving them a star!
 
